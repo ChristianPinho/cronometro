@@ -1,4 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Roboto:wght@400;700&display=swap');
 
 * {
     margin: 0;
@@ -30,6 +31,16 @@ main {
     font-size: 86px;
     color: #101820;
     margin-bottom: 32px;
+    background: #101820;
+    color: #FFFFFF;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 60px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 32px;
+    padding: 24px 12px;
+    border-radius: 14px;
+    box-shadow: inset 0 0 18px rgba(255, 255, 255, 0.8);
 }
 
 .buttons-container {
@@ -66,6 +77,30 @@ button:active {
 
 .reset-button {
     background: #3478F6;
+    transition: 0.2s ease;
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.18);
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 18px rgba(0, 0, 0, 0.22);
+}
+
+button:active {
+    transform: translateY(0);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.16);
+}
+
+.start-button {
+    background: #28A745;
+}
+
+.stop-button {
+    background: #DC3545;
+}
+
+.reset-button {
+    background: #3478f6;
 }
 
 @media (max-width: 480px) {
@@ -75,6 +110,8 @@ button:active {
 
     .timer {
         font-size: 72px;
+        font-size: 42px;
+        letter-spacing: 2px;
     }
 
     .buttons-container {
