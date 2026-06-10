@@ -22,7 +22,7 @@ function start() {
     isRunning = true;
     cron = setInterval(() => {
         seconds++;
-        timer.innerHTML = formatTime(seconds);
+        timer.textContent = formatTime(seconds);
     }, 1000);
 }
 
@@ -34,7 +34,7 @@ function stop() {
 function reset() {
     clearInterval(cron);
     seconds = 0;
-    timer.innerHTML = "00:00:00";
+    timer.textContent = formatTime(seconds);
     isRunning = false;
 }
 
